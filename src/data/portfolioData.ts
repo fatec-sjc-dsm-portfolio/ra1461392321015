@@ -5,6 +5,7 @@ export const PROJETOS_DADOS: Projeto[] = [
     id: 'api-1',
     title: 'Rede de Apoio para Pacientes Renais',
     type: 'academic',
+    semestre: '1º Semestre',
     description: 'Projeto acadêmico desenvolvido com o objetivo de criar uma plataforma digital de apoio a pacientes com doença renal crônica, facilitando o acesso a informações e recursos para pacientes e acompanhantes. O desenvolvimento foi conduzido utilizando a metodologia ágil Scrum, com organização das atividades em sprints e entregas incrementais.',
     imgSrc: '/assets/projetos/api1.png', 
     repositorio: 'https://github.com/TeamHiveAPI/API-2023.2',
@@ -32,6 +33,7 @@ export const PROJETOS_DADOS: Projeto[] = [
   id: 'api-2',
   title: 'Sistema Service Desk',
   type: 'academic',
+  semestre: '2º Semestre',
 
   description:
     'Projeto Integrador desenvolvido com o objetivo de construir uma solução para gestão de chamados de serviços, contemplando funcionalidades de cadastro, abertura e acompanhamento de solicitações, além do gerenciamento de SLA (Acordo de Nível de Serviço). A plataforma busca otimizar o planejamento, o controle e o acompanhamento dos atendimentos, considerando diferentes níveis de acesso e uma experiência de uso intuitiva.',
@@ -76,6 +78,7 @@ export const PROJETOS_DADOS: Projeto[] = [
   id: 'api-3',
   title: 'Sistema de Transparência FAPG',
   type: 'academic',
+  semestre: '3º Semestre',
   description: 'Projeto Integrador desenvolvido com o objetivo de criar um portal de transparência para a Fundação de Apoio à Pesquisa de Pós-Graduandos (FAPG). A plataforma permite a inserção e consulta de projetos, buscas avançadas por meio de filtros e visualização de estatísticas em gráficos interativos, promovendo o acesso transparente e facilitado às informações públicas.',
   imgSrc: '/assets/projetos/api3.png',
   repositorio: 'https://github.com/Sync-FATEC/API-2024.2-3SEM',
@@ -106,10 +109,64 @@ export const PROJETOS_DADOS: Projeto[] = [
   ],
 },
 
+{
+  id: 'api-4',
+  title: 'Monitoramento de Estações Meteorológicas',
+  type: 'academic',
+  semestre: '4º Semestre',
+
+  description: 'Projeto Integrador desenvolvido com o objetivo de criar um sistema de monitoramento de estações meteorológicas utilizando dispositivos ESP32 e sensores para coleta de dados ambientais. A solução integra comunicação IoT por meio do protocolo MQTT e de um broker, permitindo o envio das informações coletadas para uma API e seu armazenamento em banco de dados. Os dados são disponibilizados em uma interface web para acompanhamento e visualização das informações.',
+
+  imgSrc: '/assets/projetos/api4.png',
+  repositorio: 'https://github.com/TeamHiveAPI/API-2025.01',
+
+  tecnologias: [
+    'ESP32',
+    'C++',
+    'MQTT',
+    'Python',
+    'FastAPI',
+    'PostgreSQL',
+    'React',
+    'TypeScript'
+  ],
+
+  contribuicao: {
+    resumo: 'Minha atuação no projeto aconteceu em duas etapas. Inicialmente, atuei como Scrum Master, participando da organização da equipe e do planejamento da arquitetura de comunicação entre o ESP32 e o Back-end. Posteriormente, ao integrar outra equipe como desenvolvedor, implementei a estrutura de comunicação planejada e atuei no desenvolvimento dos serviços Back-end responsáveis pelo recebimento e processamento dos dados enviados pelos dispositivos.',
+
+    atividades: [
+      'Planejamento da arquitetura IoT: estruturação do fluxo de comunicação entre os dispositivos ESP32 e o Back-end, definindo a utilização do protocolo MQTT e de um broker para transmissão dos dados.',
+      'Organização ágil: atuação como Scrum Master na primeira equipe, apoiando o planejamento das atividades e a organização do desenvolvimento.',
+      'Desenvolvimento Back-end: implementação dos serviços utilizando Python e FastAPI para receber e processar os dados enviados pelas estações meteorológicas.',
+      'Integração MQTT: implementação da comunicação entre os dispositivos e os serviços Back-end, aplicando a arquitetura planejada inicialmente.',
+      'Persistência de dados: integração com PostgreSQL para armazenamento das informações coletadas pelas estações.'
+    ]
+  },
+
+  hardskills: [
+    'Arquitetura de comunicação IoT',
+    'Integração de dispositivos embarcados',
+    'Implementação de comunicação MQTT',
+    'Desenvolvimento de APIs REST',
+    'Persistência e gerenciamento de dados',
+    'Planejamento de arquitetura de software'
+  ],
+
+  softskills: [
+    'Liderança e organização de equipe',
+    'Visão sistêmica',
+    'Planejamento e organização',
+    'Colaboração entre equipes',
+    'Resolução de problemas',
+    'Adaptabilidade'
+  ],
+},
+
   {
   id: 'api-5',
   title: 'PrecedentIA — IA Jurídica',
   type: 'academic',
+  semestre: '5º Semestre',
   description: 'Projeto Integrador desenvolvido em parceria com a Xertica.ai para solucionar desafios relacionados à sobrecarga dos fluxos de trabalho jurídicos. O PrecedentIA utiliza Inteligência Artificial Generativa para automatizar a triagem de documentos e auxiliar na busca e análise de precedentes jurídicos, sugerindo fundamentos relevantes para apoiar a atividade jurídica.',
 
   imgSrc: '/assets/projetos/precedentia.png',
