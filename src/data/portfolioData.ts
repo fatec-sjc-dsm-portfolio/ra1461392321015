@@ -170,7 +170,7 @@ export const PROJETOS_DADOS: Projeto[] = [
   description: 'Projeto Integrador desenvolvido em parceria com a Xertica.ai para solucionar desafios relacionados à sobrecarga dos fluxos de trabalho jurídicos. O PrecedentIA utiliza Inteligência Artificial Generativa para automatizar a triagem de documentos e auxiliar na busca e análise de precedentes jurídicos, sugerindo fundamentos relevantes para apoiar a atividade jurídica.',
 
   imgSrc: '/assets/projetos/precedentia.png',
-  repositorio: 'https://github.com/fatec-sjc-dsm-portfolio/ra1461392321015',
+  repositorio: 'https://github.com/FR0M-ZER0/PrecedentIA',
 
   tecnologias: [
     'Flutter',
@@ -210,6 +210,56 @@ export const PROJETOS_DADOS: Projeto[] = [
     'Colaboração multidisciplinar',
     'Organização e planejamento',
     'Adaptabilidade'
+  ],
+},
+{
+  id: 'api-6',
+  title: 'SideBrain — Coach Inteligente para Desenvolvimento de Habilidades',
+  type: 'academic',
+  semestre: '6º Semestre',
+
+  description: 'Projeto Integrador desenvolvido com o objetivo de ajudar pessoas a desenvolver novas habilidades por meio de jornadas de aprendizagem personalizadas. A plataforma utiliza Processamento de Linguagem Natural e Inteligência Artificial para atuar como um mentor virtual, identificando o nível de conhecimento do usuário, auxiliando na definição de objetivos e propondo atividades adaptadas às suas necessidades. A solução também acompanha a evolução do aprendizado, oferecendo feedback e elementos de gamificação para tornar a experiência mais engajadora.',
+
+  imgSrc: '/assets/projetos/sidebrain.png',
+  repositorio: 'https://github.com/FR0M-ZER0/Sidebrain',
+
+  tecnologias: [
+    'React',
+    'TypeScript',
+    'Python',
+    'FastAPI',
+    'PostgreSQL',
+    'OpenAI API'
+  ],
+
+  contribuicao: {
+    resumo: 'Atuei como Product Owner, sendo responsável por compreender as necessidades do cliente, conduzir o levantamento e a organização dos requisitos e traduzir as demandas em funcionalidades para o produto. Também fui responsável por manter a comunicação entre cliente e equipe de desenvolvimento, alinhando expectativas, esclarecendo o escopo e contribuindo para que todos tivessem uma visão compartilhada dos objetivos da solução.',
+
+    atividades: [
+      'Levantamento de requisitos: identificação e organização das necessidades do cliente, transformando demandas em requisitos e funcionalidades do sistema.',
+      'Definição do produto: participação na construção e no alinhamento do escopo, contribuindo para estabelecer os objetivos e as prioridades da solução.',
+      'Gestão do Product Backlog: organização e detalhamento das histórias de usuário, mantendo as funcionalidades alinhadas às necessidades do produto.',
+      'Comunicação com o cliente: atuação como ponto de contato entre cliente e equipe, esclarecendo dúvidas, alinhando expectativas e compartilhando decisões.',
+      'Alinhamento da equipe: comunicação dos requisitos e regras de negócio aos desenvolvedores, buscando garantir uma compreensão comum das funcionalidades e entregas esperadas.'
+    ]
+  },
+
+  hardskills: [
+    'Engenharia de requisitos',
+    'Modelagem de regras de negócio',
+    'Gestão de Product Backlog',
+    'Escrita e detalhamento de histórias de usuário',
+    'Priorização de funcionalidades',
+    'Documentação de requisitos'
+  ],
+
+  softskills: [
+    'Comunicação interpessoal',
+    'Liderança e colaboração',
+    'Visão de produto',
+    'Organização e planejamento',
+    'Negociação e alinhamento de expectativas',
+    'Pensamento analítico'
   ],
 },
 {
@@ -260,6 +310,7 @@ export const PROJETOS_DADOS: Projeto[] = [
     'Empreendedorismo'
   ],
 },
+
 {
   id: 'personal-1',
   title: 'Website Institucional — Escola de Capoeira Benaias',
