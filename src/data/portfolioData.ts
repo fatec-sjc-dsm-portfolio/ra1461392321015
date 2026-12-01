@@ -352,7 +352,7 @@ export const PROJETOS_DADOS: Projeto[] = [
   ],
 
   softskills: [
-    'Gestão e relacionamento com clientes',
+    'Gestão e relacionamento com cliente',
     'Comunicação interpessoal',
     'Autonomia e proatividade',
     'Organização e planejamento',
